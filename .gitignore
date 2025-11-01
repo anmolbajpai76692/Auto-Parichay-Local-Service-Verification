@@ -1,0 +1,48 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.tmp
+*.swp
+*.swo
+*.bak
+*.orig
+
+# Node
+node_modules/
+**/node_modules/
+.npm/
+pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+/build/
+/dist/
+/out/
+/.next/
+.next/
+/.nuxt/
+.nuxt/
+/.svelte-kit/
+coverage/
+lib/
+public/build/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS/Editor
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# Misc
+.tmp/
+.cache/
